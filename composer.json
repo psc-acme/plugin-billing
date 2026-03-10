@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/plugin-billing",
+    "description": "Package plugin-billing for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\PluginBilling\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "illuminate/database": "^11.0",
+        "symfony/http-foundation": "^7.0",
+        "doctrine/collections": "^2.0",
+        "illuminate/support": "^11.0",
+        "symfony/http-kernel": "^6.2"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.0"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
